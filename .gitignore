@@ -1,0 +1,93 @@
+fitness-planner/jdk
+fitness-planner/log.txt
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# compiled output
+dist
+tmp
+/out-tsc
+**/.temp
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+
+# misc
+/.angular/cache
+/.sass-cache
+/connect.lock
+/coverage
+/reports
+**/*.log
+/typings
+.xlsx
+.xls
+/.history
+
+# System Files
+.DS_Store
+Thumbs.db
+test/
+!.github/actions/test/
+apps/*/tsconfig.nx-tmp
+libs/__ngcc_entry_points__.json
+apps/*/node_modules/
+**/.cache/
+**/.angular/
+
+.nx/cache
+.nx/workspace-data
+.angular
+migrations.json
+
+undefined/
+*/*.junit.xml
+
+storybook-static
+build-storybook.log
+
+vite.config.*.timestamp*
+vitest.config.*.timestamp*
+.cursor/rules/nx-rules.mdc
+.github/instructions/nx.instructions.md
+**/cypress/downloads/
+
+.env
+.claude/
+log.txt
+commandlinetools.zip
+platform-tools.zip
+jdk/
+
+# Expo
+node_modules/
+.expo/
+.yarn/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+cache/
+
+
+test-output

@@ -1,0 +1,28 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/fitness-app"
+    },
+    {
+      "path": "./libs/ui"
+    },
+    {
+      "path": "./libs/features/home"
+    },
+    {
+      "path": "./libs/data-access"
+    },
+    {
+      "path": "./libs/features/workout"
+    },
+    {
+      "path": "./libs/features/exercise-list"
+    },
+    {
+      "path": "./apps/fitness-app-expo"
+    }
+  ]
+}

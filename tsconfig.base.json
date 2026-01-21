@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "importHelpers": true,
+    "isolatedModules": true,
+    "lib": ["es2022"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmitOnError": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "es2022",
+    "baseUrl": ".",
+    "paths": {
+      "@fitness-planner/data-access": ["libs/data-access/src/index.ts"],
+      "@fitness-planner/feature-home": ["libs/features/home/src/index.ts"],
+      "@fitness-planner/feature-workout": ["libs/features/workout/src/index.ts"],
+      "@fitness-planner/feature-exercise-list": ["libs/features/exercise-list/src/index.ts"],
+      "@fitness-planner/ui": ["libs/ui/src/index.ts"]
+    }
+  }
+}
