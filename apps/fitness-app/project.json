@@ -1,0 +1,14 @@
+{
+  "name": "@fitness-planner/fitness-app",
+  "tags": ["scope:fitness-app", "type:app"],
+  "implicitDependencies": ["@fitness-planner/fitness-app"],
+  "targets": {
+    "build": {
+      "executor": "@nx/expo:build",
+      "options": {
+        "platform": "native",
+        "outputPath": "dist/apps/fitness-app"
+      }
+    }
+  }
+}

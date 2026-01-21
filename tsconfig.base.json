@@ -17,12 +17,6 @@
     "strict": true,
     "target": "es2022",
     "baseUrl": ".",
-    "paths": {
-      "@fitness-planner/data-access": ["libs/data-access/src/index.ts"],
-      "@fitness-planner/feature-home": ["libs/features/home/src/index.ts"],
-      "@fitness-planner/feature-workout": ["libs/features/workout/src/index.ts"],
-      "@fitness-planner/feature-exercise-list": ["libs/features/exercise-list/src/index.ts"],
-      "@fitness-planner/ui": ["libs/ui/src/index.ts"]
-    }
+    "paths": {}
   }
 }
