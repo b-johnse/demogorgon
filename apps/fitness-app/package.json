@@ -1,6 +1,7 @@
 {
   "name": "@fitness-planner/fitness-app",
   "version": "0.0.1",
+  "main": "index.js",
   "private": true,
   "scripts": {
     "eas-build-post-install": "cd ../../ && node tools/scripts/eas-build-post-install.mjs . apps/fitness-app",
