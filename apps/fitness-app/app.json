@@ -1,13 +1,16 @@
 {
   "expo": {
     "name": "FitnessApp",
-    "slug": "@fitness-planner/fitness-app",
+    "slug": "fitness-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "@fitness-planner/fitness-app",
+    "scheme": "fitnessapp",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
+    "updates": {
+      "checkAutomatically": "ON_ERROR_RECOVERY"
+    },
     "ios": {
       "supportsTablet": true
     },
